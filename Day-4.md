@@ -2,7 +2,7 @@
 
 
 Question for Mongovan and implemented responses:
-* Just "check off" each part of the order/items
+* Record everything about the order (size, type, price, amount, etc.)
 * pdf file is best
 * Different prices for size and shirt type, no difference for color
 * No return discounts
