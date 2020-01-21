@@ -7,4 +7,4 @@ Question for Mongovan and implemented responses:
 * Different prices for size and shirt type, no difference for color
 * No return discounts
 
-Worked on using html to better present invoice. Debugged smaller parts (ex. Ten decimal places after price). Who's Joe?
+Worked on using html to better present invoice. Debugged smaller parts (ex. Ten decimal places after price).
